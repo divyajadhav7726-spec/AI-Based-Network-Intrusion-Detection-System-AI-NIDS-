@@ -1,0 +1,2 @@
+# AI-Based-Network-Intrusion-Detection-System-AI-NIDS-
+The AI-Based Network Intrusion Detection System (AI-NIDS) is aML based web application designed to detect malicious network activities and cyberattacks. It uses the Random Forest algorithm and UNSW-NB15 dataset to classify network traffic as Normal or Attack. Technologies used include Python, Flask, HTML, CSS, JavaScript, SQL, and Machine Learning.
